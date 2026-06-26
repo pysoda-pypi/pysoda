@@ -1,0 +1,4 @@
+pgzero
+pygame
+pygame_gui
+opencv-python

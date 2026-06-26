@@ -1,0 +1,13 @@
+MANIFEST.in
+README.md
+README.rst
+setup.cfg
+setup.py
+pysoda/__init__.py
+pysoda/cvplus.py
+pysoda/guiplus.py
+pysoda/pgzplus.py
+pysoda.egg-info/PKG-INFO
+pysoda.egg-info/SOURCES.txt
+pysoda.egg-info/dependency_links.txt
+pysoda.egg-info/top_level.txt
